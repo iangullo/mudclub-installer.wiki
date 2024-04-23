@@ -1,8 +1,8 @@
 # MudClub: installation
-Available for Linux systems - This should probably work also in other unices - there's an automated [mudclub-installer](https://github.com/iangullo/mudclub-installer/releases/tag/v0.1.0). Tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
+Available for Linux systems - This should probably work also in other unices - this is an automated [mudclub-installer](https://github.com/iangullo/mudclub-installer/releases/tag/v0.1.1). Tested to work on **Debian 12** - appreciate any feedback on other installations (if any).
 
 This installer performs the following operations:
- 1. Pull the latest code from the [master](https://github.com/iangullo/mudclub/tree/master) development branch to `/srv/rails/mudclub`.
+ 1. Pull the latest code from the MudClub server [master](https://github.com/iangullo/mudclub/tree/master) development branch to `/srv/rails/mudclub`.
  2. Create local `mudclub` user/group to manage the MudClub server.
  3. Create the required [PostgreSQL](https://www.postgresql.org/) database and user.
  4. Compile all necessary gems, assets and javascript packages.
